@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#F3F8FC"/>
+  <circle cx="1050" cy="110" r="220" fill="#E8F1FD"/>
+  <circle cx="140" cy="540" r="180" fill="#E8F1FD"/>
+  <rect x="88" y="84" width="1024" height="462" rx="28" fill="#FFFFFF" stroke="#DCE7F5" stroke-width="2"/>
+  <rect x="148" y="148" width="64" height="64" rx="16" fill="#1246A6"/>
+  <path d="M162 186 C168 174, 176 172, 182 180 C188 188, 195 184, 199 172" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <text x="234" y="192" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="40" font-weight="700" fill="#0F1E36">蓝海加速</text>
+  <text x="148" y="286" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="52" font-weight="700" fill="#0F1E36">纯净高速跨境网络加速体验</text>
+  <text x="148" y="352" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="28" fill="#4A5E78">极速秒开 4K 流媒体与 AI 工具 · 全平台客户端支持 · 新人首月 8 折仅 20 元</text>
+  <rect x="148" y="408" width="260" height="64" rx="32" fill="#1246A6"/>
+  <text x="278" y="450" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">立即注册享 8 折</text>
+  <text x="1040" y="492" text-anchor="end" font-family="'DM Sans',sans-serif" font-size="22" fill="#6E829C">lanhaijiasu.mom</text>
+</svg>
